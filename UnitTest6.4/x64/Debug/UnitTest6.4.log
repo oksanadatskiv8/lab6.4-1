@@ -1,0 +1,10 @@
+﻿  pch.cpp
+  UnitTest6.4.cpp
+C:\Student\lab6.4\UnitTest6.4\UnitTest6.4.cpp(21,25): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/UnitTest6.4.cpp')
+  
+C:\Student\lab6.4\UnitTest6.4\UnitTest6.4.cpp(28,21): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  (compiling source file '/UnitTest6.4.cpp')
+  
+     Creating library C:\Student\lab6.4\x64\Debug\UnitTest6.4.lib and object C:\Student\lab6.4\x64\Debug\UnitTest6.4.exp
+  UnitTest6.4.vcxproj -> C:\Student\lab6.4\x64\Debug\UnitTest6.4.dll
